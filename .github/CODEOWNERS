@@ -1,0 +1,7 @@
+# Default owner for everything
+*                         @kimani-mburu
+
+# Security-sensitive areas require an owner review
+/docs/engineering/        @kimani-mburu
+/SECURITY.md              @kimani-mburu
+/.github/                 @kimani-mburu
