@@ -1,0 +1,17 @@
+[package]
+name = "nexus-collector"
+description = "Nexus_X site collector (scaffold)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license-file.workspace = true
+publish.workspace = true
+
+[dependencies]
+nexus-core.workspace = true
+nexus-inventory.workspace = true
+nexus-parsers.workspace = true
+nexus-policy.workspace = true
+
+[lints]
+workspace = true
