@@ -39,3 +39,30 @@
 
 # debug information files
 *.dwo
+
+# Rust
+target/
+**/*.rs.bk
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Secrets and local data
+.env
+.env.*
+*.pem
+*.key
+*.pcap
+*.pcapng
+*.sqlite
+*.db
+.DS_Store

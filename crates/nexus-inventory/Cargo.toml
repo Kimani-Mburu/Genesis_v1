@@ -1,0 +1,15 @@
+[package]
+name = "nexus-inventory"
+description = "Device inventory and identity for the Nexus_X collector"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license-file.workspace = true
+publish.workspace = true
+
+[dependencies]
+nexus-core.workspace = true
+nexus-parsers.workspace = true
+
+[lints]
+workspace = true
